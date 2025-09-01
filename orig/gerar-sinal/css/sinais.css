@@ -1,0 +1,154 @@
+.percent{
+    height: 27px;
+    display: flex;
+    overflow: hidden;
+    line-height: 0;
+    font-size: .75rem;
+    background-color: #e9ecef;
+    /* border-radius: .25rem; */
+    position: relative;
+    z-index: 1;
+    border-radius: 18px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.percent p{
+    z-index: 15;    
+    position: absolute;
+    text-align: center;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    transform: translateY(14px);
+    color: black;
+}
+
+.percent-bar{
+    /* background-color: #ffc107; */
+    background-image: linear-gradient(45deg,rgba(255,255,255,.15) 25%,transparent 25%,transparent 50%,rgba(255,255,255,.15) 50%,rgba(255,255,255,.15) 75%,transparent 75%,transparent);
+    background-size: 1rem 1rem;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -ms-flex-pack: center;
+    justify-content: center;
+    overflow: hidden;
+    color: #fff;
+    text-align: center;
+    white-space: nowrap;
+    /* background-color: #007bff; */
+    transition: width .6s ease;
+    -webkit-animation: progress-bar-stripes 1s linear infinite;
+    animation: progress-bar-stripes 1s linear infinite;
+    /* animation: ; */
+    z-index: 10;
+}
+
+
+.yellow{
+    background-color: #ffc107;
+}
+
+.green{
+    background-color: #28a745;
+}
+
+.red{
+    background-color: #dc3545;
+}
+
+.game-name {
+  font-size: 24px;
+  font-weight: bold;
+  color: #3BC117; /* Adjust color to your preference */
+  margin-bottom: 10px;
+}
+
+/* Container Styles */
+.slots {
+  text-align: center;
+  border: 2px solid #3BC117; /* Updated primary color */
+  border-radius: 15px;
+  margin: 20px;
+  padding: 30px;
+  background-color: #31373d; /* White background */
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+}
+
+/* RTP Styles */
+.rtp {
+  font-size: 18px; /* Larger font size for emphasis */
+  color: #fff; /* Match with primary color for contrast */
+  font-weight: bold; /* Make it stand out */
+}
+
+
+.percent-txt {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Round Info Styles */
+.round-info {
+  font-size: 18px; /* Slightly smaller font size */
+}
+
+
+.row {
+    color: #fff;
+    display: flex;
+    align-items: center;
+}
+
+.label {
+  font-weight: bold; /* Make labels stand out */
+}
+
+#gerar-sinal {
+  background-color: #3BC117;
+  color: #FFF;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: transform 0.2s ease-in-out;
+}
+
+#gerar-sinal:active {
+  transform: scale(0.95);
+}
+
+/* Button Hover Effect */
+#gerar-sinal:hover {
+    color: #fff;
+  background-color: #3BC117; /* Slightly darker shade on hover */
+}
+
+
+.loading-animation::after {
+ content: "";
+ display: inline-block;
+ width: 0px;
+ height: 2px;
+ background-color: #3BC117;
+ animation: ellipsis 1.25s infinite alternate;
+}
+
+@keyframes ellipsis {
+  0% {
+    width: 0px;
+ }
+  100% {
+    width: 30px;
+ }
+}
+
+/* Hide the entire div */
+#hidden-container-rtp {
+  display: none;
+}
